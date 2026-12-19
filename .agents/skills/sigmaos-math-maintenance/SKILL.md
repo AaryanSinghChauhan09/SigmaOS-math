@@ -1,6 +1,6 @@
 ---
 name: sigmaos-math-maintenance
-description: Maintain SigmaOS-math (component): SigmaOS integration component
+description: "Maintain SigmaOS-math (component): SigmaOS integration component"
 ---
 
 # SigmaOS-math Maintenance & Parity Skill
