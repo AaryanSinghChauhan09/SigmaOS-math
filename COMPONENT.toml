@@ -2,4 +2,4 @@
 name = "SigmaOS-math"
 kind = "component"
 version = "0.1.0"
-description = "SigmaOS integration component"
+description = "SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library"
