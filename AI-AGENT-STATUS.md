@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-math
 - **Description:** SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library
-- **Implementation:** Rust crate — 2 source file(s), ~350 LOC
+- **Implementation:** Rust — 2 source file(s), ~350 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
