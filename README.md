@@ -1,26 +1,34 @@
 # SigmaOS-math
 
-SigmaOS integration component.
+> SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library
 
-## Features
+Mathematics component integration: symbol lookup, expression helpers,
+launch/status, and version reporting.
 
-- Configuration management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-math` / `SigmaOS_math`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-math <launch|status|version|symbols>
+sigmaos-math --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-science](https://github.com/AaryanSinghChauhan09/SigmaOS-science)
+- [SigmaOS-education](https://github.com/AaryanSinghChauhan09/SigmaOS-education)
