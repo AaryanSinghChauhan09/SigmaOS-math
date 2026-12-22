@@ -3,6 +3,6 @@ name = "SigmaOS-math"
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
-description = "SigmaOS math component"
+description = "SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library"
 
 [dependencies]
