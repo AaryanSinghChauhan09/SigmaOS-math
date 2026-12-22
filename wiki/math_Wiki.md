@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-math is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-math`
 
 **Depends on:** (none)
 

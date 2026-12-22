@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library"
 
+[contract]
+provides = ["sigmaos-math"]
+depends_on = []
+
 [maturity]
 status = "implemented"
