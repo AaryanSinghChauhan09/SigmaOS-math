@@ -30,5 +30,4 @@ sigmaos-math --help
 
 ## See Also
 
-- [SigmaOS-science](https://github.com/AaryanSinghChauhan09/SigmaOS-science)
-- [SigmaOS-education](https://github.com/AaryanSinghChauhan09/SigmaOS-education)
+- [SigmaOS-jupyter](https://github.com/AaryanSinghChauhan09/SigmaOS-jupyter)
