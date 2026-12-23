@@ -1,10 +1,10 @@
 # SigmaOS-math
 
-SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library.
+Front-end over the `SigmaOS_math` integration library.
 
 ## Overview
 
-`SigmaOS-math` — SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library. It follows the fleet-wide
+`SigmaOS-math` — Front-end over the `SigmaOS_math` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 # SigmaOS-math
 
-> SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library
+> Front-end over the `SigmaOS_math` integration library
 
 Mathematics component integration: symbol lookup, expression helpers,
 launch/status, and version reporting.
