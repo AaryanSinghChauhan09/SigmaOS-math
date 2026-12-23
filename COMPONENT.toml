@@ -9,4 +9,4 @@ provides = ["sigmaos-math"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
